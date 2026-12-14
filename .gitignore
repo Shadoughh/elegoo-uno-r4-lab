@@ -1,0 +1,12 @@
+git init -b main
+cat << 'EOF' > .gitignore
+*.hex
+*.elf
+*.bin
+*.eep
+*.map
+build/
+libraries/
+.DS_Store
+Thumbs.db
+.vscode/
